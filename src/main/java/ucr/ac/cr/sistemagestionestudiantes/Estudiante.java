@@ -14,11 +14,24 @@ public class Estudiante {
     private String nombre;
     private String correo;
 
-    public Estudiante(String carnet, String nombre, String correo) {
-        this.carnet = carnet;
-        this.nombre = nombre;
-        this.correo = correo;
+   public Estudiante(String carnet, String nombre, String correo) {
+
+    if (carnet == null || carnet.isBlank()) {
+        throw new IllegalArgumentException(
+                "El carnet no puede estar vacío"
+        );
     }
+
+    if (nombre == null || nombre.isBlank()) {
+        throw new IllegalArgumentException(
+                "El nombre no puede estar vacío"
+        );
+    }
+
+    this.carnet = carnet;
+    this.nombre = nombre;
+    this.correo = correo;
+}
 
     public String getCarnet() {
         return carnet;
