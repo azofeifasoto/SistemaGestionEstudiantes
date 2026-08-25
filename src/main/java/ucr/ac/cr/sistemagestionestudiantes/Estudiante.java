@@ -32,7 +32,9 @@ public class Estudiante {
         return correo;
     }
 
-    public String mostrarInformacion() {
-        return carnet + " - " + nombre + " - " + correo;
-    }
+   public String mostrarInformacion() {
+    return "Carnet: " + carnet
+            + " | Nombre: " + nombre
+            + " | Correo: " + correo;
+   }
 }
